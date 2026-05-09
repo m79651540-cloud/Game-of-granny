@@ -1,0 +1,51 @@
+body {
+    text-align: center;
+    background: black;
+    color: white;
+    font-family: Arial;
+}
+
+#gameArea {
+    width: 600px;
+    height: 400px;
+    background: darkred;
+    margin: auto;
+    position: relative;
+    border: 3px solid white;
+}
+
+#player {
+    width: 30px;
+    height: 30px;
+    background: cyan;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+
+#granny {
+    width: 30px;
+    height: 30px;
+    background: white;
+    position: absolute;
+    top: 300px;
+    left: 500px;
+}
+
+#key {
+    width: 20px;
+    height: 20px;
+    background: yellow;
+    position: absolute;
+    top: 200px;
+    left: 250px;
+}
+
+#door {
+    width: 40px;
+    height: 60px;
+    background: brown;
+    position: absolute;
+    top: 150px;
+    left: 550px;
+}
